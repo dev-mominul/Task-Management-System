@@ -1,7 +1,3 @@
-Here’s a clean **README.md** draft you can drop straight into your repo. I made it student/project-friendly, professional, and tailored for your PHP + MySQL task management system:
-
----
-
 # Task Management System (PHP + MySQL)
 
 A simple **Task Management System** built with PHP and MySQL.
@@ -155,10 +151,4 @@ From `seed.sql`:
 
 ## 👨‍💻 Contributors
 
-* Md. Ozaire Wasit (ID: 2222425)
-* Farjana Nahin (ID: 2331463)
-
----
-
-Would you like me to also **generate the `schema.sql` and `seed.sql` files** for your `users` and `tasks` tables so they’re ready to add to the repo?
-
+* Mominul Islam
