@@ -161,3 +161,4 @@ From `seed.sql`:
 ---
 
 Would you like me to also **generate the `schema.sql` and `seed.sql` files** for your `users` and `tasks` tables so they’re ready to add to the repo?
+
