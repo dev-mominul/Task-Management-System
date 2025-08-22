@@ -99,7 +99,7 @@ cd project-repo
 * Open in browser:
 
   ```
-  http://localhost/project-repo/public
+  https://mominulislam.com/sp/6
   ```
 
 ---
@@ -112,13 +112,6 @@ From `seed.sql`:
 * **Password:** `Admin@123`
 
 > ⚠️ Change the admin password immediately after first login.
-
----
-
-## 📚 Documentation
-
-* Full report: [`docs/project-report.pdf`](docs/project-report.pdf)
-* ER diagram, UML diagrams, and screenshots are inside `docs/`.
 
 ---
 
@@ -137,15 +130,6 @@ From `seed.sql`:
 * Sessions are validated before accessing restricted pages
 * `.env` file is ignored in Git to protect credentials
 * Always rotate DB password if leaked
-
----
-
-## 📌 Future Improvements
-
-* Add CSRF protection
-* Use prepared statements everywhere
-* Implement pagination and search
-* Docker support for easier setup
 
 ---
 
